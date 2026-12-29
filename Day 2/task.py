@@ -20,6 +20,19 @@ print("5s Notes: ", ((((ammount%100)%50)%20)%10)//5)
 print("2s Notes: ", (((((ammount%100)%50)%20)%10)%5)//2)
 print("1s Notes: ", ((((((ammount%100)%50)%20)%10)%5)%2)//1)
 
+# WAP to check one char and check that entered char is upper, is lower, digit, special symbol and acc. to that display proper message.
+char = input("Enter one character: ")
+
+if len(char) != 1:
+    print("Please enter exactly one character.")
+elif char.isupper():
+    print("The character is uppercase.")
+elif char.islower():
+    print("The character is lowercase.")
+elif char.isdigit():
+    print("The character is a digit.")
+else:
+    print("The character is a special symbol.")
+    
  '''   
 
-# WAP to check one char and check that entered char is upper, is lower, digit, special symbol and acc. to that display proper message.
