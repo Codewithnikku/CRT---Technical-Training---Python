@@ -49,7 +49,6 @@ for i in s:
         cons += 1
 print(f"Vowels: {vowel}, Consonent: {cons}")
 
-'''
 v  = ['a', 'e', 'i', 'o', 'u']
 s = input("Enteer string: ")
 found = []
@@ -60,3 +59,13 @@ for i in s:
             found.append(i)
 print("Found vowels: ", found)
 print("Unique vowesls: ", len(found), " from the given word: ", s)
+
+'''
+
+# String Functions:
+s = "Python is a High level programming Language"
+print(s.lower())
+print(s.upper())
+print(s.swapcase())
+print(s.title())
+print(s.capitalize())

@@ -1,0 +1,21 @@
+OOPS
+SDLC --> Agile, Wterfall, etc.
+SQLID
+ACID props
+
+Where we Can Declare Staic variable?
+- Inside a class but outside a method
+- In a constructor by usinsg name
+- In a instance method by using class name
+
+How do we access static Variable?
+- Inside a instance method using self or class name
+-  In a constructor using self or class name
+- In a class method using class variable or class name
+
+
+How many Types of arguments in Function:
+- Variable length argument
+- Positional argument
+- keyword argument
+- Default argument
