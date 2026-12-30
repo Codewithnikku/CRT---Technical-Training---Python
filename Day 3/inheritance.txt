@@ -1,0 +1,9 @@
+Inheritance
+- Base class : A class in which inherits its property to another is called base class of parent class.
+- derived class : A class in which properties are inherited is calledas derived class or child class.*
+
+Types of Inheritance:
+1. Single Inheritance
+    syntax: class derived_class(base_class)
+2. Multiple Inheritance
+3. Multilevel Inheritance
