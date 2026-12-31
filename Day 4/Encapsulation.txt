@@ -1,0 +1,5 @@
+- Encapsualtion is a process of protecting the data and functionality of class in a single unit.
+- This mechanishm is often used to protect the data of an object  from other objects..
+- It's One of the fundamentals principles in  any programmin language that supports OOP
+- we need to add two underscores as a prefix to make a variable private.
+- Once we make a variable as private, we can't access them directly from the objects of that class.

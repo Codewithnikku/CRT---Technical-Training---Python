@@ -1,0 +1,21 @@
+[] Polymorphism:
+
+- Polymorphism means having many forms
+- We can define Polymorphism is the ability of message to be displayed in more than one form
+- In C++ there are two types of polymorphism
+     -> Compile time Polymorphism
+     -> Runtime Polymorphism
+
+Method | Function overloading:
+ A method | Function having same name but different arguments then such type of method is called method overloading.
+
+ Operartor overloading:
+     - Here Operartor overloading is same Operartor for multiple purppose is called operator Overloading.
+     eg: + operator is use for string concatenation and addition.
+
+
+Method Overriding:
+- method Overriding co relating with inheritance because here parent and child relationship comes under the consideration in case of 
+inheritance parent class property by default available for child class also so that means child can also use parent property.
+
+- Overriding supports both Method and constructor Overriding.
