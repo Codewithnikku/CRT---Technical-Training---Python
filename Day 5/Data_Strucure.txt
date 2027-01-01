@@ -1,0 +1,12 @@
+- Data strucure are different ways of organizing data on your computer, that can be use effectively.
+- Algorithm: In every algorrithm you want to check efficiency and correctness.
+- use of data strucure: In project Data strucure used in data processing
+    input the data -> process it -> return output
+    35, 21, 11, 30 -> combine, sorting, etc -> return resiult
+
+    Non primtive -
+        Linear :-
+            static - Array
+            Dynamic - Linked list, stack, queue
+        Non Linear:-
+            Tree, Graph
