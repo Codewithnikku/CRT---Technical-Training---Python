@@ -1,0 +1,49 @@
+- Data strucure are different ways of organizing data on your computer, that can be use effectively.
+- Algorithm: In every algorrithm you want to check efficiency and correctness.
+- use of data strucure: In project Data strucure used in data processing
+    input the data -> process it -> return output
+    35, 21, 11, 30 -> combine, sorting, etc -> return resiult
+
+    Non primtive -
+        Linear :-
+            static - Array
+            Dynamic - Linked list, stack, queue
+        Non Linear:-
+            Tree, Graph
+
+Searching Algorithm:
+    - Linear Search:
+    - Binary Search:
+
+Time Complexity types:
+Big O: less or eqaul to worst case --> O(N)
+Big omega(_-_):  at least more than best case --> _-_(1)
+Big Thetha: within bound worst and best case --> (-)(n/2)
+
+O(1) - Constant Time Complexity
+arr = [1, 2, 3, 4, 5]
+arr[0] # It takes constant time to access the first element.
+
+O(N) - Linear Time Complexity
+arr = [1, 2, 3, 4, 5]
+for i in arr:
+    print(i)
+Linear time since it visitingevery element of Array
+
+O(log n)
+arr = [1, 2, 3, 4, 5]
+for i in range(0, len(arr), 3):
+    print(i)
+Logarithmic time since it is visiting only some elements
+
+O(n2^2) Quadratic Time complexity
+arr = [1, 2, 3, 4, 5]
+for i in arr:
+    for j in arr:
+        print(i, j)
+
+O(2^n) Exponetial Time
+def fibonacci(n):
+    if n<= 1:
+       return 1
+    return fibonacci(n-1) + fibonacci(n-2)
