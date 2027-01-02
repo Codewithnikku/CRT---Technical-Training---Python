@@ -1,0 +1,17 @@
+Stack Operations:
+- Create stack: O(1), O(1)
+- push: O(1) | O(n^2), O(1)
+- pop: O(1), O(1)
+- Peek: O(1), O(1)
+- isEmpty: O(1), O(1)
+- deleteStack: O(1), O(1)
+
+Stack Implementation:
+
+- Stack using list:
+    - easy to Implement 
+    - Speed problem when it grows
+
+- Stack usixng linked list:
+    - fast Performance
+    - Implementation is not easy.
